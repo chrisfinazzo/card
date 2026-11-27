@@ -1,0 +1,56 @@
+:root {
+  --primary: Times New Roman, Times, Baskerville, Georgia, serif;
+}
+
+@page {
+  width: 2in;
+  height: 3.5in;
+}
+
+@media print {
+body {
+  height: 100%;
+  background-color: #F4F4F4;
+  font-family: var(--primary);
+  margin: 0;
+  padding: 0;
+  }
+
+.business-card {
+  width: 2in;
+  height: 3.5in;
+  background: #FFFFFF;
+  }
+
+.name {
+  font-size: 12pt;
+  font-weight: bold;
+  color: #333333;
+  margin-bottom: 5mm;
+  white-space: nowrap;
+  }
+
+.title {
+  font-size: 10pt;
+  color: #555555;
+  margin-bottom: 8mm;
+  white-space: nowrap;
+  }
+
+ .info {
+  font-size: 10pt;
+  color: #222222;
+  margin: 3mm 0;
+  line-height: 1.2;
+  }
+
+  .info a {
+  color: #0066CC;
+  text-decoration: none;
+  }
+
+  .info a:hover {
+  text-decoration: underline;
+  }
+  
+}
